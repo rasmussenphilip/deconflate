@@ -3,14 +3,16 @@
 ## Authors
 
 - **Philip Rasmussen**. Author, maintainer.
+  [](https://orcid.org/0000-0002-1936-7254)
 
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/rasmussenphilip/deconflate/blob/v1.0.0/inst/CITATION)
+[`inst/CITATION`](https://github.com/rasmussenphilip/deconflate/blob/main/inst/CITATION)
 
 Rasmussen P (2026). deconflate: Adjusting Impact Estimates for
 Co-Occurring Conditions. R package version 1.0.0.
+doi:10.5281/zenodo.24689098.
 https://github.com/rasmussenphilip/deconflate
 
     @Manual{,
@@ -18,6 +20,7 @@ https://github.com/rasmussenphilip/deconflate
       author = {Philip Rasmussen},
       year = {2026},
       note = {R package version 1.0.0},
+      doi = {10.5281/zenodo.24689098},
       url = {https://github.com/rasmussenphilip/deconflate},
     }
 

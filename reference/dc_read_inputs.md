@@ -185,7 +185,7 @@ parameters:
 ``` r
 dir <- file.path(tempdir(), "deconflate-inputs")
 dc_template(dir, overwrite = TRUE)
-#> Wrote 4 files to /tmp/RtmpX2JPlC/deconflate-inputs
+#> Wrote 4 files to /tmp/RtmpbjBafT/deconflate-inputs
 m <- dc_read_inputs(conditions = file.path(dir, "conditions.csv"),
                     associations = file.path(dir, "associations.csv"),
                     impacts = file.path(dir, "yield.csv"),

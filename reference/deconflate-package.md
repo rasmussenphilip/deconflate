@@ -174,7 +174,9 @@ Useful links:
 ## Author
 
 **Maintainer**: Philip Rasmussen <phr@sund.ku.dk>
+([ORCID](https://orcid.org/0000-0002-1936-7254))
 
 Authors:
 
 - Philip Rasmussen <phr@sund.ku.dk>
+  ([ORCID](https://orcid.org/0000-0002-1936-7254))

@@ -19,7 +19,11 @@ al. (2022, *Prev. Vet. Med.* 203:105617,
 applied to global dairy cattle diseases in Rasmussen et al. (2024, *J.
 Dairy Sci.* 107:6945–6970,
 [doi:10.3168/jds.2023-24626](https://doi.org/10.3168/jds.2023-24626)).
-To cite the package, see `citation("deconflate")`.
+The package is archived on Zenodo
+([doi:10.5281/zenodo.24689098](https://doi.org/10.5281/zenodo.24689098),
+all versions; version 1.0.0:
+[doi:10.5281/zenodo.24689099](https://doi.org/10.5281/zenodo.24689099)).
+To cite it, see `citation("deconflate")`.
 
 ## Installation
 
@@ -134,6 +138,15 @@ plot(res2, type = "contributions")
   [`plot()`](https://rdrr.io/r/graphics/plot.default.html) and
   [`plot_data()`](https://rasmussenphilip.github.io/deconflate/reference/plot_data.md)
   for results, sensitivity and thresholds.
+
+## Funding
+
+Co-funded by the European Union (European Partnership on Animal Health
+and Welfare, EUPAHW, grant agreement 101136346). Views and opinions
+expressed are however those of the author(s) only and do not necessarily
+reflect those of the European Union or the European Research Executive
+Agency. Neither the European Union nor the granting authority can be
+held responsible for them.
 
 ## Getting help
 

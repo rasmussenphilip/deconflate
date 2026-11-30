@@ -39,7 +39,7 @@ risk.
 ``` r
 dir <- file.path(tempdir(), "outcome-draws")
 dc_template(dir, overwrite = TRUE)
-#> Wrote 4 files to /tmp/RtmpX2JPlC/outcome-draws
+#> Wrote 4 files to /tmp/RtmpbjBafT/outcome-draws
 m <- dc_read_inputs(conditions = file.path(dir, "conditions.csv"),
                     associations = file.path(dir, "associations.csv"),
                     impacts = list(yield = file.path(dir, "yield.csv"),
