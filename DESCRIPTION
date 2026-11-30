@@ -4,7 +4,8 @@ Title: Adjusting Impact Estimates for Co-Occurring Conditions
 Version: 1.0.0
 Authors@R:
     person("Philip", "Rasmussen", email = "phr@sund.ku.dk",
-           role = c("aut", "cre"))
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-1936-7254"))
 Description: Adjusts ("de-conflates") the impact estimates of conditions that
     co-occur (e.g. diseases, management practices or traits) for the
     statistical associations between them, so that their impacts can be

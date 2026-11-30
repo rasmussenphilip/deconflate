@@ -2,13 +2,14 @@
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/rasmussenphilip/deconflate/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/rasmussenphilip/deconflate/actions/workflows/R-CMD-check.yaml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24689098.svg)](https://doi.org/10.5281/zenodo.24689098)
 <!-- badges: end -->
 
 Impact estimates are usually made one condition at a time: animals (or people, herds, farms) with a condition are compared with those without it. But conditions co-occur, so each estimate partly carries the impacts of the conditions associated with it, and adding such estimates up counts shared impacts more than once. `deconflate` adjusts ("de-conflates") the estimates so that they can be aggregated without double counting.
 
 A *condition* is anything a unit has or has not and that can co-occur with others: a disease, a management practice, a housing system, a trait or an exposure. Nothing in the model is specific to disease or health, and impacts can be losses or gains.
 
-The package develops the conditional probability model of Rasmussen et al. (2022, *Prev. Vet. Med.* 203:105617, [doi:10.1016/j.prevetmed.2022.105617](https://doi.org/10.1016/j.prevetmed.2022.105617)), applied to global dairy cattle diseases in Rasmussen et al. (2024, *J. Dairy Sci.* 107:6945–6970, [doi:10.3168/jds.2023-24626](https://doi.org/10.3168/jds.2023-24626)). To cite the package, see `citation("deconflate")`.
+The package develops the conditional probability model of Rasmussen et al. (2022, *Prev. Vet. Med.* 203:105617, [doi:10.1016/j.prevetmed.2022.105617](https://doi.org/10.1016/j.prevetmed.2022.105617)), applied to global dairy cattle diseases in Rasmussen et al. (2024, *J. Dairy Sci.* 107:6945–6970, [doi:10.3168/jds.2023-24626](https://doi.org/10.3168/jds.2023-24626)). The package is archived on Zenodo ([doi:10.5281/zenodo.24689098](https://doi.org/10.5281/zenodo.24689098), all versions; version 1.0.0: [doi:10.5281/zenodo.24689099](https://doi.org/10.5281/zenodo.24689099)). To cite it, see `citation("deconflate")`.
 
 ## Installation
 
@@ -65,6 +66,10 @@ plot(res2, type = "contributions")
 - **Conflicting inputs and known signs:** conflicts are shown rather than hidden. Where the sign of an impact is known, `dc_constraint()` imposes it as an explicit, optional assumption, per condition (a loss, a gain, or the sign of the raw estimate): the package finds the inputs nearest to those entered at which it holds, reports which inputs had to move and how far, and draws the intervals from the input distributions updated by the assumption.
 - **Uncertainty, sensitivity and thresholds:** intervals from draws of the inputs (`n_draws`, on several cores with `cores`); `sensitivity()` ranks the inputs that matter, entered or not; `threshold()` and `threshold_prob()` find where a ranking, a sign or a total changes, and how likely that is.
 - **Validation and plots:** `simulate_raw_impacts()` shows what studies would report given true impacts; `plot()` and `plot_data()` for results, sensitivity and thresholds.
+
+## Funding
+
+Co-funded by the European Union (European Partnership on Animal Health and Welfare, EUPAHW, grant agreement 101136346). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.
 
 ## Getting help
 

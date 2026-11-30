@@ -138,11 +138,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Philip Rasmussen \email{phr@sund.ku.dk}
+\strong{Maintainer}: Philip Rasmussen \email{phr@sund.ku.dk} (\href{https://orcid.org/0000-0002-1936-7254}{ORCID})
 
 Authors:
 \itemize{
-  \item Philip Rasmussen \email{phr@sund.ku.dk}
+  \item Philip Rasmussen \email{phr@sund.ku.dk} (\href{https://orcid.org/0000-0002-1936-7254}{ORCID})
 }
 
 }

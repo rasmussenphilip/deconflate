@@ -3,12 +3,14 @@ citHeader("To cite deconflate in publications, please cite the package and the m
 bibentry(
   bibtype = "Manual",
   title = "deconflate: Adjusting Impact Estimates for Co-Occurring Conditions",
-  author = person("Philip", "Rasmussen"),
+  author = person("Philip", "Rasmussen", comment = c(ORCID = "0000-0002-1936-7254")),
   year = "2026",
   note = paste("R package version", meta$Version),
+  doi = "10.5281/zenodo.24689098",
   url = "https://github.com/rasmussenphilip/deconflate",
   textVersion = paste0("Rasmussen P (2026). deconflate: Adjusting Impact Estimates for Co-Occurring Conditions. ",
-                       "R package version ", meta$Version, ". https://github.com/rasmussenphilip/deconflate")
+                       "R package version ", meta$Version, ". doi:10.5281/zenodo.24689098. ",
+                       "https://github.com/rasmussenphilip/deconflate")
 )
 
 bibentry(
