@@ -1,0 +1,8 @@
+^\.github$
+^\.Rproj\.user$
+^[^/]*\.Rproj$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^README\.md$
+^LICENSE\.md$

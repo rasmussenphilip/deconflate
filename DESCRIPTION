@@ -1,0 +1,49 @@
+Package: deconflate
+Type: Package
+Title: Adjusting Impact Estimates for Co-Occurring Conditions
+Version: 1.0.0
+Authors@R:
+    person("Philip", "Rasmussen", email = "phr@sund.ku.dk",
+           role = c("aut", "cre"))
+Description: Adjusts ("de-conflates") the impact estimates of conditions that
+    co-occur (e.g. diseases, management practices or traits) for the
+    statistical associations between them, so that their impacts can be
+    aggregated without double counting (Rasmussen et al. 2022
+    <doi:10.1016/j.prevetmed.2022.105617>; Rasmussen et al. 2024
+    <doi:10.3168/jds.2023-24626>). One model: a maximum-entropy
+    distribution of condition combinations fitted to the
+    prevalences and every association row (odds ratios, risk ratios, risk
+    differences, phi, prevalences and odds ratio ratios, about pairs,
+    combinations or subgroups, crude or adjusted). Every impact row
+    (crude, adjusted, within a subgroup, or about a combination of
+    conditions) is an equation in each condition's own impact and the
+    interactions; several estimates of one quantity are pooled or fitted
+    together. Additive impacts (e.g. milk yield; on an additive,
+    multiplicative or logit scale) and event impacts (hazard ratios, rate
+    ratios, risk ratios, odds ratios and risk differences of, e.g.,
+    culling, through a snapshot hazard model with the risk attributable to
+    the conditions) are supported, also several outcomes on one population with
+    shared draws. Includes Shapley attribution, propagation of input
+    uncertainty (with optional partial pooling of the associations and
+    interactions that no study estimates), a diagnosis of conflicting
+    inputs, feasibility checks, threshold searches and sensitivity
+    screening.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.1.0)
+Imports:
+    graphics,
+    grDevices,
+    parallel,
+    stats,
+    utils
+Suggests:
+    lpSolve,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
+URL: https://github.com/rasmussenphilip/deconflate,
+    https://rasmussenphilip.github.io/deconflate/
+BugReports: https://github.com/rasmussenphilip/deconflate/issues

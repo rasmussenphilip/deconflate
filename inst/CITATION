@@ -1,0 +1,51 @@
+citHeader("To cite deconflate in publications, please cite the package and the method it implements:")
+
+bibentry(
+  bibtype = "Manual",
+  title = "deconflate: Adjusting Impact Estimates for Co-Occurring Conditions",
+  author = person("Philip", "Rasmussen"),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  url = "https://github.com/rasmussenphilip/deconflate",
+  textVersion = paste0("Rasmussen P (2026). deconflate: Adjusting Impact Estimates for Co-Occurring Conditions. ",
+                       "R package version ", meta$Version, ". https://github.com/rasmussenphilip/deconflate")
+)
+
+bibentry(
+  bibtype = "Article",
+  title = paste("Estimating the burden of multiple endemic diseases and health conditions using Bayes' Theorem:",
+                "A conditional probability model applied to UK dairy cattle"),
+  author = c(person("Philip", "Rasmussen"), person(c("Alexandra", "P. M."), "Shaw"),
+             person("Violeta", "Muñoz"), person("Mieghan", "Bruce"), person(c("Paul", "R."), "Torgerson")),
+  journal = "Preventive Veterinary Medicine",
+  year = "2022",
+  volume = "203",
+  pages = "105617",
+  doi = "10.1016/j.prevetmed.2022.105617",
+  note = "Corrigendum: Preventive Veterinary Medicine 210 (2023) 105795, doi:10.1016/j.prevetmed.2022.105795",
+  textVersion = paste("Rasmussen P, Shaw APM, Munoz V, Bruce M, Torgerson PR (2022).",
+                      "Estimating the burden of multiple endemic diseases and health conditions using Bayes' Theorem:",
+                      "A conditional probability model applied to UK dairy cattle.",
+                      "Preventive Veterinary Medicine 203:105617. doi:10.1016/j.prevetmed.2022.105617.",
+                      "Corrigendum: Preventive Veterinary Medicine 210:105795 (2023). doi:10.1016/j.prevetmed.2022.105795.")
+)
+
+bibentry(
+  bibtype = "Article",
+  title = "Global losses due to dairy cattle diseases: A comorbidity-adjusted economic analysis",
+  author = c(person("Philip", "Rasmussen"), person(c("Herman", "W."), "Barkema"), person(c("Prince", "P."), "Osei"),
+             person("James", "Taylor"), person(c("Alexandra", "P."), "Shaw"), person("Beate", "Conrady"),
+             person("Gemma", "Chaters"), person("Violeta", "Muñoz"), person(c("David", "C."), "Hall"),
+             person(c("Ofosuhene", "O."), "Apenteng"), person("Jonathan", "Rushton"),
+             person(c("Paul", "R."), "Torgerson")),
+  journal = "Journal of Dairy Science",
+  year = "2024",
+  volume = "107",
+  number = "9",
+  pages = "6945--6970",
+  doi = "10.3168/jds.2023-24626",
+  textVersion = paste("Rasmussen P, Barkema HW, Osei PP, Taylor J, Shaw AP, Conrady B, Chaters G, Munoz V, Hall DC,",
+                      "Apenteng OO, Rushton J, Torgerson PR (2024). Global losses due to dairy cattle diseases:",
+                      "A comorbidity-adjusted economic analysis. Journal of Dairy Science 107:6945-6970.",
+                      "doi:10.3168/jds.2023-24626.")
+)

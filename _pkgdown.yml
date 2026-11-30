@@ -1,0 +1,49 @@
+url: https://rasmussenphilip.github.io/deconflate/
+template:
+  bootstrap: 5
+reference:
+- title: Describing the population and impacts
+  contents:
+  - dc_conditions
+  - dc_associations
+  - dc_population
+  - dc_impacts
+  - dc_model
+- title: Reading inputs
+  contents:
+  - dc_read_inputs
+  - dc_check_inputs
+  - dc_template
+- title: Adjustment
+  contents:
+  - deconflate
+  - outcome_draws
+  - dc_constraint
+  - dc_nearest_inputs
+- title: Joint distribution and feasibility
+  contents:
+  - fit_joint
+  - check_feasibility
+- title: Contributions
+  contents:
+  - contribution_table
+  - summary.dc_result
+- title: Uncertainty
+  contents:
+  - distributions
+- title: Sensitivity and thresholds
+  contents:
+  - sensitivity
+  - threshold
+  - threshold_prob
+- title: Plots
+  contents:
+  - plots
+  - plot_data
+- title: Examples and validation
+  contents:
+  - example_supplement
+  - simulate_raw_impacts
+- title: internal
+  contents:
+  - deconflate-package
