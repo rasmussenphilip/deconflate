@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/rasmussenphilip/deconflate/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/rasmussenphilip/deconflate/blob/v1.0.0/inst/CITATION)
 
 Rasmussen P (2026). deconflate: Adjusting Impact Estimates for
 Co-Occurring Conditions. R package version 1.0.0.
