@@ -44,7 +44,7 @@ The file paths, invisibly.
 ``` r
 dir <- file.path(tempdir(), "my-inputs")
 dc_template(dir, overwrite = TRUE)
-#> Wrote 4 files to /tmp/RtmpJrQlMj/my-inputs
+#> Wrote 4 files to /tmp/RtmpGBjmJX/my-inputs
 yield <- dc_read_inputs(conditions = file.path(dir, "conditions.csv"),
                         associations = file.path(dir, "associations.csv"),
                         impacts = file.path(dir, "yield.csv"),
